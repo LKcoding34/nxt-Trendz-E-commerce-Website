@@ -1,0 +1,47 @@
+.cart-summary-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 10px;
+}
+
+.order-heading {
+  color: #616e7c;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+  align-self: flex-end;
+}
+
+.total-price {
+  color: #171f46;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.items-count {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #616e7c;
+  align-self: flex-end;
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  border: none;
+  border-radius: 3px;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  padding: 8px 20px 8px 24px;
+  width: 100%;
+}
+@media screen and (min-width: 768px) {
+  .checkout-button {
+    align-self: flex-end;
+    width: 15%;
+  }
+}
